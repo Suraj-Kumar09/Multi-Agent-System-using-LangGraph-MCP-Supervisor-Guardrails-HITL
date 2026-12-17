@@ -459,7 +459,7 @@ TripMate-AI-Planner-Using-MCP/
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/Suraj-Kumar09/TripMate-AI-Planner-Using-MCP.git
+git clone https://github.com/Suraj-Kumar09/Multi-Agent-System-using-LangGraph-MCP-Supervisor-Guardrails-HITL.git
 
 cd TripMate-AI-Planner-Using-MCP
 ```
@@ -709,6 +709,8 @@ Potential next steps include:
 
 ### Suraj Kumar
 
+**AI/ML Engineer | Generative AI | MLOps | LLMOps**
+
 **B.Tech — Artificial Intelligence & Data Science**
 
 Interested in:
@@ -721,7 +723,6 @@ MLOps
 LLMOps
 Machine Learning
 Cloud & Deployment
-```
 
 ### Connect
 
